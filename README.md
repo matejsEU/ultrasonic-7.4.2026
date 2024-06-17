@@ -13,7 +13,7 @@ Jak to celé funguje
 
 1. Mikroprocesor vygeneruje na pinu TRIGGER krátký impulz, kterým senzoru řekne,
    aby zahájil měření.
-2. Senzor na pinu ECHO vygeneruje impulz, který je přesně tak dlouhý jako se zvuk 
+2. Senzor na pinu ECHO vygeneruje impulz, který je přesně tak dlouhý, jako se zvuk 
    šíří od senzoru k překážce a zase zpět.
 
 Schema zapojení
@@ -30,7 +30,7 @@ impulz. Celé řešení se tedy více/méně stojí na problému *jak změřím 
 impulzu*. 
 
 Měřit délku impulzu budeme časovačem. V tomto příkladu jsem použil TIM2. Předděličku
-jsem si nastavil tak aby jeden tik trval 1 µs.
+jsem si nastavil tak, aby jeden tik trval 1 µs.
 
 ### Tupé čekání na hranu.
 
@@ -47,6 +47,6 @@ Toto řešení najdete ve funkci `get_echo_time()`.
 Toto měření je neblokující. Vše okolo je potom řešeno technikou
 ["stavový automat"](http://www.elektromys.eu/clanky/stm8_12_automat/clanek.html).
 
-Časovač nakonfiguruji tak, aby se jeho registr při vzestupné hraně přepsal do registru
-CC1 a při sestupné hraně do registru CC2 (Capture/Compare registry). Potom stačí od sebe
-odečíst CC2 a CC1 a mám čas trvání ECHO impulzu.
+Časovač nakonfiguruji tak, aby se jeho registr při vzestupné hraně přepsal do
+registru `CC1` a při sestupné hraně do registru `CC2` (Capture/Compare
+registry). Potom stačí od sebe odečíst `CC2` a `CC1` a mám čas trvání ECHO impulzu.

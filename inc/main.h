@@ -1,6 +1,12 @@
 #ifndef _MAIN_H_
 #define _MAIN_H_ 1
 
+#define ECHO_PORT GPIOD
+#define ECHO_PIN GPIO_PIN_4
+#define TRIGGER_PORT GPIOB
+#define TRIGGER_PIN GPIO_PIN_6
+
+
 #define LOW(BAGR) GPIO_WriteLow(BAGR##_PORT, BAGR##_PIN)
 #define HIGH(BAGR) GPIO_WriteHigh(BAGR##_PORT, BAGR##_PIN)
 #define REVERSE(BAGR) GPIO_WriteReverse(BAGR##_PORT, BAGR##_PIN)
