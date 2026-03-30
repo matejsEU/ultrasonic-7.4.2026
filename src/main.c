@@ -26,7 +26,7 @@ uint16_t get_echo_time(void) {
 
     HIGH(TRIGGER);
     HIGH(LED);
-    delay_ms(9);
+    delay_us(12);
     LOW(TRIGGER);
     LOW(LED);
 
