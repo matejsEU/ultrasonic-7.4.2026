@@ -1,13 +1,11 @@
-Ultrazvukový senzor vzdálenosti HC-SR04
-=========================================
+# Ultrazvukový senzor vzdálenosti HC-SR04
 
 Datasheety jsou [jeden](datasheets/HC-SR04-Ultrasonic.pdf) lepší
 než [druhý](datasheets/HCSR04.pdf)
 
 ![](datasheets/HC-SR04-Ultrasonic-Distance-Sensor-Pinout.webp)
 
-Jak to celé funguje
------------------------
+## Jak to celé funguje
 
 ![timing diagram](datasheets/timing.png)
 
@@ -16,14 +14,12 @@ Jak to celé funguje
 2. Senzor na pinu ECHO vygeneruje impulz, který je přesně tak dlouhý, jako se zvuk 
    šíří od senzoru k překážce a zase zpět.
 
-Schema zapojení
-----------------------------
+## Schema zapojení
 
 ![]()
 
 
-Stručná funkce programu
-----------------------------
+## Stručná funkce programu
 
 ... no ...ono nám stačí vygenerovat spouštěcí impulz a změřit jak dlouho trvá ECHO
 impulz. Celé řešení se tedy více/méně stojí na problému *jak změřím čas trvání ECHO
@@ -40,7 +36,8 @@ Při této hraně si zapíšu obsah registru časovače. Pak zase tupě čekám 
 hranu. Jakmile přijde, zase zapíšu obsah registru časovače a tyto dvě zapamatované
 hodnoty od sebe odečtu. :) hotovo.
 
-Toto řešení najdete ve funkci `get_echo_time()`.
+Toto řešení najdete ve funkci `get_echo_time()` v souboru [main.c](src/main.c) na této
+větvy [main](#).
 
 ### Měření pomocí pokročilých funkcí časovače.
 
@@ -50,3 +47,5 @@ Toto měření je neblokující. Vše okolo je potom řešeno technikou
 Časovač nakonfiguruji tak, aby se jeho registr při vzestupné hraně přepsal do
 registru `CC1` a při sestupné hraně do registru `CC2` (Capture/Compare
 registry). Potom stačí od sebe odečíst `CC2` a `CC1` a mám čas trvání ECHO impulzu.
+
+Toto řešení najdete na větvi [hw_solution](#)
