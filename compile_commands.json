@@ -1,46 +1,31 @@
 [
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
-  "file": "src/main.c",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
+  "file": "src/uart1.c",
   "arguments": [
    "sdcc",
    "-c",
    "-Iinc",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
    "-D__SDCC",
    "-D__SDCC__",
    "-DSDCC_VERSION=40000",
-   "src/main.c"
+   "src/uart1.c"
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
-  "file": "src/stm8s_it.c",
-  "arguments": [
-   "sdcc",
-   "-c",
-   "-Iinc",
-   "-I../SPL/inc",
-   "-DSTM8S208",
-   "-D_SDCC",
-   "-D_SDCC_",
-   "-D__SDCC",
-   "-D__SDCC__",
-   "-DSDCC_VERSION=40000",
-   "src/stm8s_it.c"
-  ]
- },
- {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "src/milis.c",
   "arguments": [
    "sdcc",
    "-c",
    "-Iinc",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -51,13 +36,14 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "src/delay.c",
   "arguments": [
    "sdcc",
    "-c",
    "-Iinc",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -68,12 +54,49 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
+  "file": "src/main.c",
+  "arguments": [
+   "sdcc",
+   "-c",
+   "-Iinc",
+   "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
+   "-DSTM8S208",
+   "-D_SDCC",
+   "-D_SDCC_",
+   "-D__SDCC",
+   "-D__SDCC__",
+   "-DSDCC_VERSION=40000",
+   "src/main.c"
+  ]
+ },
+ {
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
+  "file": "src/stm8s_it.c",
+  "arguments": [
+   "sdcc",
+   "-c",
+   "-Iinc",
+   "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
+   "-DSTM8S208",
+   "-D_SDCC",
+   "-D_SDCC_",
+   "-D__SDCC",
+   "-D__SDCC__",
+   "-DSDCC_VERSION=40000",
+   "src/stm8s_it.c"
+  ]
+ },
+ {
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_adc2.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -84,12 +107,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_awu.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -100,12 +124,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_beep.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -116,12 +141,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_can.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -132,12 +158,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_clk.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -148,12 +175,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_exti.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -164,12 +192,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_flash.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -180,12 +209,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_gpio.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -196,12 +226,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_i2c.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -212,12 +243,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_itc.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -228,12 +260,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_iwdg.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -244,12 +277,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_rst.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -260,12 +294,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_spi.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -276,12 +311,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_tim1.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -292,12 +328,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_tim2.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -308,12 +345,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_tim3.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -324,12 +362,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_tim4.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -340,12 +379,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_uart1.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -356,12 +396,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_uart3.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
@@ -372,12 +413,13 @@
   ]
  },
  {
-  "directory": "/home/marek/Programming/STM8/00-STM8S-toolchain",
+  "directory": "/home/sme43392@spseol.cz/ultrasonic_sensor",
   "file": "../SPL/src/stm8s_wwdg.c",
   "arguments": [
    "sdcc",
    "-c",
    "-I../SPL/inc",
+   "-I/usr/local/stow/sdcc-4.5.20/share/sdcc/include",
    "-DSTM8S208",
    "-D_SDCC",
    "-D_SDCC_",
